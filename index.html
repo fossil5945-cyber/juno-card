@@ -84,7 +84,6 @@ img{max-width:100%}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:2px 2px 12px}
 .tag{font-size:8.5px;font-weight:600;letter-spacing:.24em;color:var(--muted);text-transform:uppercase;white-space:nowrap}
 .tag.gold{color:var(--gold);letter-spacing:.2em}
-.tag.gold{color:var(--gold);letter-spacing:.2em}
 
 /* ---------- 명함 앞면 재현 ---------- */
 .card{
@@ -233,6 +232,7 @@ img{max-width:100%}
 .modal .mtile img{display:block;width:100%;height:auto;image-rendering:pixelated;border-radius:3px}
 .modal .mcap{margin-top:12px;text-align:center;color:var(--ink-dark);font-size:15px;font-weight:700}
 .modal .msub{display:block;margin-top:3px;font-size:9px;font-weight:600;letter-spacing:.22em;color:#8A6C2A;text-transform:uppercase}
+.modal .mhint{margin:0;text-align:center;font-size:11px;color:var(--muted);letter-spacing:.01em}
 .modal .mclose{border:1px solid var(--hair);border-radius:999px;padding:9px 24px;font-size:13px;color:var(--sec)}
 .modal .mclose:hover{color:var(--gold-l);border-color:rgba(212,175,55,.45)}
 
@@ -362,9 +362,9 @@ img{max-width:100%}
 
   <div class="section-label reveal d4">Group companies</div>
   <section class="affs reveal d5" aria-label="계열사">
-    <div class="aff"><img src="assets/aff-studio.png" alt="" width="30" height="30"><span class="nm">Juno<br>Studio</span></div>
-    <div class="aff"><img src="assets/aff-story.png" alt="" width="30" height="30"><span class="nm">Juno<br>Story</span></div>
-    <div class="aff"><img src="assets/aff-aicenter.png" alt="" width="30" height="30"><span class="nm">Juno<br>AI Center</span></div>
+    <div class="aff"><img src="assets/aff-studio.png" alt="" width="30" height="30" loading="lazy" decoding="async"><span class="nm">Juno<br>Studio</span></div>
+    <div class="aff"><img src="assets/aff-story.png" alt="" width="30" height="30" loading="lazy" decoding="async"><span class="nm">Juno<br>Story</span></div>
+    <div class="aff"><img src="assets/aff-aicenter.png" alt="" width="30" height="30" loading="lazy" decoding="async"><span class="nm">Juno<br>AI Center</span></div>
   </section>
 
   <footer class="foot reveal d5">
@@ -388,6 +388,7 @@ img{max-width:100%}
     <img id="qrModalImg" src="qr-contact.svg" alt="">
     <div class="mcap"><span id="qrModalTitle">연락처 저장</span><span class="msub" id="qrModalSub"></span></div>
   </div>
+  <p class="mhint">화면 밝기를 높이면 더 잘 찍힙니다</p>
   <button class="mclose" type="button" id="qrModalClose">닫기</button>
 </div>
 
@@ -535,10 +536,7 @@ img{max-width:100%}
   document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeQr(); });
 
   /* 홈 화면 바로가기(?qr=1)로 열면 QR을 바로 크게 */
-  if (new URLSearchParams(location.search).get("qr") === "1" &&
-      window.matchMedia("(display-mode: standalone), (display-mode: minimal-ui)").matches){
-    setTimeout(openQr, 320);
-  }
+  if (new URLSearchParams(location.search).get("qr") === "1") setTimeout(openQr, 300);
 
   /* ---- PWA ---- */
   if ("serviceWorker" in navigator && location.protocol === "https:"){
