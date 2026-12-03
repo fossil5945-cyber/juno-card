@@ -82,12 +82,13 @@ img{max-width:100%}
 
 /* ---------- top bar ---------- */
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:2px 2px 12px}
-.top .mk{display:block;height:16px;width:auto}
-.tag{font-size:8.5px;font-weight:500;letter-spacing:.26em;color:var(--muted);text-transform:uppercase;white-space:nowrap}
+.tag{font-size:8.5px;font-weight:600;letter-spacing:.24em;color:var(--muted);text-transform:uppercase;white-space:nowrap}
+.tag.gold{color:var(--gold);letter-spacing:.2em}
+.tag.gold{color:var(--gold);letter-spacing:.2em}
 
 /* ---------- 명함 앞면 재현 ---------- */
 .card{
-  position:relative;overflow:hidden;aspect-ratio:90/50;
+  position:relative;overflow:hidden;aspect-ratio:90/50;margin-top:2px;
   display:flex;flex-direction:column;justify-content:space-between;
   padding:7.4% 6.8% 6.6%;
   border-radius:14px;
@@ -267,7 +268,8 @@ img{max-width:100%}
 <main class="wrap">
 
   <header class="top reveal">
-    <img class="mk" src="assets/juno-wordmark.webp" alt="JUNO COMMERCE" width="170" height="32">    <span class="tag">Digital card</span>
+    <span class="tag gold">JUNO COMMERCE</span>
+    <span class="tag">Digital card</span>
   </header>
 
   <!-- 명함 앞면 (v6 FINAL) -->
