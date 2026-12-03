@@ -82,7 +82,7 @@ img{max-width:100%}
 
 /* ---------- top bar ---------- */
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:2px 2px 12px}
-.top .mk{display:block;height:13px;width:auto}
+.top .mk{display:block;height:16px;width:auto}
 .tag{font-size:8.5px;font-weight:500;letter-spacing:.26em;color:var(--muted);text-transform:uppercase;white-space:nowrap}
 
 /* ---------- 명함 앞면 재현 ---------- */
@@ -135,7 +135,7 @@ img{max-width:100%}
 .tabs{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0 0 10px;
   border-bottom:1px solid var(--hair2)}
 .tab{
-  position:relative;padding:9px 4px 10px;font-size:12.5px;font-weight:600;letter-spacing:-0.01em;
+  position:relative;padding:11px 4px 12px;font-size:13px;font-weight:600;letter-spacing:-0.01em;
   color:var(--muted);transition:color .18s;
 }
 .tab[aria-selected="true"]{color:var(--ink)}
@@ -143,8 +143,6 @@ img{max-width:100%}
   content:"";position:absolute;left:14%;right:14%;bottom:-1px;height:2px;border-radius:2px;
   background:linear-gradient(90deg,rgba(212,175,55,0),var(--gold-l),rgba(212,175,55,0));
 }
-.tab .id{display:block;font-size:9px;font-weight:500;letter-spacing:.2em;color:var(--gold-d);text-transform:uppercase;margin-top:2px}
-.tab[aria-selected="true"] .id{color:var(--gold)}
 
 .qr-stage{
   display:flex;justify-content:center;
@@ -269,7 +267,7 @@ img{max-width:100%}
 <main class="wrap">
 
   <header class="top reveal">
-    <img class="mk" src="assets/juno-wordmark.webp" alt="JUNO COMMERCE" width="133" height="25">    <span class="tag">Digital card</span>
+    <img class="mk" src="assets/juno-wordmark.webp" alt="JUNO COMMERCE" width="170" height="32">    <span class="tag">Digital card</span>
   </header>
 
   <!-- 명함 앞면 (v6 FINAL) -->
@@ -297,10 +295,10 @@ img{max-width:100%}
   <section class="scan reveal d2" aria-label="QR 코드">
     <div class="tabs" role="tablist" aria-label="QR 선택">
       <button class="tab" role="tab" id="tab-contact" aria-selected="true" aria-controls="qrPanel" data-qr="qr-contact.svg" data-title="연락처 저장" data-sub="Save contact · vCard">
-        연락처 저장<span class="id">vCard</span>
+        연락처 저장
       </button>
       <button class="tab" role="tab" id="tab-pickle" aria-selected="false" aria-controls="qrPanel" data-qr="qr-pickle.svg" data-title="피클 연결" data-sub="Pickle @aistudio">
-        피클 연결<span class="id">@aistudio</span>
+        피클 연결
       </button>
     </div>
     <div class="qr-stage">
