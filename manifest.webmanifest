@@ -1,0 +1,28 @@
+{
+  "name": "김준호 · JUNO COMMERCE 디지털 명함",
+  "short_name": "JUNO 명함",
+  "description": "JUNO COMMERCE 대표 김준호의 디지털 명함. 연락처 저장 QR과 피클 연결.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./?src=home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0D0E12",
+  "theme_color": "#0D0E12",
+  "categories": ["business", "utilities"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "QR 바로 열기",
+      "short_name": "QR",
+      "description": "현장에서 바로 보여줄 연락처 QR",
+      "url": "./?qr=1",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
