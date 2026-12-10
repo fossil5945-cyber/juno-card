@@ -486,6 +486,7 @@ img{max-width:100%}
       pre.onload = function(){ qrImg.src = src; qrImg.style.opacity = "1"; };
       pre.src = src;
     }
+    qrImg.alt = tab.getAttribute("data-title") + " QR 코드";
     qrCap.textContent = tab.getAttribute("data-title");
     qrSub.textContent = tab.getAttribute("data-sub");
     panel.setAttribute("data-qr", src);
