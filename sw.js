@@ -1,12 +1,12 @@
 /* JUNO 명함 · 현장에서 신호가 약해도 열리도록 핵심 파일만 캐시한다. */
-const CACHE = "juno-card-v6-2";
+const CACHE = "juno-card-v6-3";
 const SHELL = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./juno.vcf",
   "./qr-contact.svg",
-  "./qr-pickle.svg",
+  "./qr-aispacepluss.svg",
   "./assets/juno-wordmark.webp",
   "./assets/juno-wordmark.png",
   "./assets/aff-studio.png",

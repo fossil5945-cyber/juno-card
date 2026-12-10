@@ -15,7 +15,8 @@
 | `icon-192.png` · `icon-512.png` · `icon-512-maskable.png` · `apple-touch-icon.png` | 앱 아이콘 |
 | `juno.vcf` | 연락처 파일 (UTF-8, CRLF, vCard 3.0) |
 | `qr-contact.svg` | 연락처 저장 QR (내용 = `juno.vcf` 와 동일, ECC M 65모듈) |
-| `qr-pickle.svg` | Pickle 연결 QR — `pickle://user?user_id=…` (`@aistudio`, ECC M 37모듈) |
+| `qr-pickle.svg` | (레거시) Pickle 연결 QR — `pickle://user?user_id=…` (`@aistudio`, ECC M 37모듈). 페이지 탭에서는 빠지고 연락처 패널의 `@aistudio` 행만 남음 |
+| `qr-aispacepluss.svg` | 공간더하기 홈페이지 QR — `https://aispacepluss.com` (ECC M 25모듈, 오른쪽 탭) |
 | `juno_lockscreen_qr.png` | 잠금화면·갤러리용 QR 명함 (1080×1920) |
 | `og.png` → `og.jpg` | 공유 미리보기 (1200×630) |
 | `assets/juno-wordmark.webp` · `.png` | 확정 `JUNO` 골드 워드마크 (투명) |
@@ -56,4 +57,4 @@
 ## 수정할 때
 
 - 이름·직함·연락처는 `index.html` 상단부와 `juno.vcf`, QR은 `make_qr` 스크립트로 함께 갱신해야 서로 어긋나지 않습니다.
-- `sw.js`의 `CACHE` 이름(`juno-card-v6-2`)을 올려야 방문자 브라우저의 옛 캐시가 교체됩니다.
+- `sw.js`의 `CACHE` 이름(`juno-card-v6-3`)을 올려야 방문자 브라우저의 옛 캐시가 교체됩니다.
